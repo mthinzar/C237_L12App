@@ -1,0 +1,160 @@
+body {
+  background-color: #f8f5f1 !important;
+  font-family: Arial, sans-serif;
+  color: #5b4f47;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #5b4f47;
+  padding: 15px 30px;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+.nav-link {
+  color: white !important;
+  margin-left: 20px;
+}
+
+/* Home page */
+.home-section {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.home-section h2 {
+  margin-bottom: 50px;
+  color: #5b4f47;
+}
+
+#date {
+  font-size: 22px;
+}
+
+#clock {
+  font-size: 65px;
+  font-weight: bold;
+  color: #a67c52;
+  margin-bottom: 70px;
+}
+
+/* Buttons */
+.main-btn {
+  background-color: #a67c52;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.main-btn:hover {
+  background-color: #8b6845;
+  color: white;
+}
+
+.small-btn {
+  background-color: #d8d2c8;
+  color: #5b4f47;
+  padding: 6px 14px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.delete-btn {
+  background-color: #c97b63;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 5px;
+}
+
+/* Entries page */
+.page-title {
+  color: #5b4f47;
+  margin-bottom: 20px;
+}
+
+.empty-box {
+  border: 2px solid #d8d2c8;
+  background-color: white;
+  width: 60%;
+  margin: 50px auto;
+  padding: 60px;
+  border-radius: 10px;
+}
+
+.journal-container {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.journal-card {
+  background-color: white;
+  width: 240px;
+  padding: 20px;
+  border: 2px solid #d8d2c8;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.journal-card h4 {
+  text-align: center;
+  color: #5b4f47;
+}
+
+/* Add and edit form */
+.journal-form {
+  background-color: white;
+  width: 70%;
+  margin: 70px auto;
+  padding: 45px;
+  border: 2px solid #d8d2c8;
+  border-radius: 15px;
+}
+
+.journal-form h1 {
+  text-align: center;
+  color: #5b4f47;
+  margin-bottom: 35px;
+}
+
+.journal-form label {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.journal-form input,
+.journal-form select,
+.journal-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #d8d2c8;
+  border-radius: 8px;
+}
+
+.journal-form textarea {
+  height: 150px;
+}
+
+.journal-form button {
+  width: 100%;
+  background-color: #a67c52;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.journal-form button:hover {
+  background-color: #8b6845;
+}

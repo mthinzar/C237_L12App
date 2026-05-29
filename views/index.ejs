@@ -1,18 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <title>My Simple Application</title>
+  <title>Daily Journal</title>
+  <link rel="stylesheet" href="/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
-    <!-- Activity 4: Insert code here to include the header (found in the partials folder) to your page -->
-    <%- include('partials/navbar') %>
 
-    <h1>Welcome to My Simple Application!</h1>
-    <p>Do customise this App accordingly</p>
-    <p> Hi </p>
+<body>
+
+<%- include("partials/navbar") %>
+
+<div class="home-section">
+  <h2>A Place for Your Thoughts</h2>
+
+  <p id="date"></p>
+  <h1 id="clock"></h1>
+
+  <a href="/entries" class="main-btn">Go to Journal Entries</a>
+</div>
+
+<script>
+  function updateClock() {
+    const now = new Date();
+
+    // convert date object into readable format
+    document.getElementById("date").innerText = now.toDateString();
+    // convert current time into readable format
+    document.getElementById("clock").innerText = now.toLocaleTimeString();
+  }
+
+// syntax : setInterval(functionName, milliseconds) 
+  setInterval(updateClock, 1000);
+  updateClock();
+</script>
+
 </body>
 </html>
